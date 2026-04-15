@@ -1,0 +1,145 @@
+SPACECRAFT MANUFACTURING INSPECTION REPORTS
+Digital Knowledge Twin - Quality Assurance Division
+============================================================
+
+REPORT ID: IR-2024-001
+DATE: 2024-01-06
+INSPECTOR: I101 - Dr. Meera Sharma
+COMPONENT: Thermal Panel (TP-001)
+SUBSYSTEM: Thermal Management
+INSPECTION METHOD: Ultrasonic Inspection
+
+FINDINGS:
+Ultrasonic inspection of Thermal Panel TP-001 revealed delamination at bonding layer interface between layers 3 and 4. The defect was identified at coordinate zone B3-C4 with a measured delamination area of approximately 12 cm². The severity score assigned is 7 (HIGH). This represents a bonding failure that may compromise thermal conductivity and structural integrity under thermal cycling conditions.
+
+RULE TRIGGERED: R005 - Ultrasonic Threshold Failure (AS9100D)
+ACTION REQUIRED: Panel must be re-bonded. Re-inspection mandatory before integration.
+COMPLIANCE STATUS: NON-COMPLIANT
+
+CORRECTIVE ACTION: The bonding layer must be fully stripped and re-applied using approved epoxy adhesive per ECSS-Q-ST-70-71 specification. Temperature and pressure profiles must be strictly maintained during re-cure.
+
+============================================================
+
+REPORT ID: IR-2024-002
+DATE: 2024-01-08
+INSPECTOR: I102 - Eng. Rajesh Kumar
+COMPONENT: Propulsion Nozzle (PN-001)
+SUBSYSTEM: Propulsion
+INSPECTION METHOD: Pressure Test + Penetrant Testing
+
+FINDINGS:
+Micro-crack detected on propulsion nozzle PN-001 at the weld joint between throat section and converging section. The crack propagates approximately 3mm depth with 8mm surface length. Penetrant testing confirmed open crack morphology. Severity score: 9 (CRITICAL).
+
+RULE TRIGGERED: R001 - Crack Severity Threshold (AS9100D) | R003 - Propulsion Nozzle Defect (AS9100D + NASA-STD-5019)
+ACTION REQUIRED: IMMEDIATE HALT of integration. Component failure declared.
+COMPLIANCE STATUS: FAILED
+
+CORRECTIVE ACTION: Mandatory re-weld by certified TIG welding technician. Full non-destructive evaluation (NDE) suite required post-rework. Chief Engineer notification sent. Launch schedule impact: +5 days estimated.
+
+============================================================
+
+REPORT ID: IR-2024-003
+DATE: 2024-01-10
+INSPECTOR: I103 - Eng. Priya Nair
+COMPONENT: Antenna Mount (AM-001)
+SUBSYSTEM: Communication
+INSPECTION METHOD: Laser Alignment Check
+
+FINDINGS:
+Antenna mount AM-001 shows misalignment of 1.2 degrees from boresight axis. Tolerance per ECSS-Q-ST-70 specification is 0.5 degrees maximum. This is the second occurrence of misalignment on this component during manufacturing.
+
+RULE TRIGGERED: R008 - Antenna Misalignment (ECSS-Q-ST-70)
+ACTION REQUIRED: REWORK - Realignment required. Recurrence count = 2, approaching escalation threshold.
+COMPLIANCE STATUS: NON-COMPLIANT
+
+CORRECTIVE ACTION: Mounting bracket shimming performed. Laser re-alignment confirmed 0.1 degree residual after rework. Component cleared for next inspection phase.
+
+============================================================
+
+REPORT ID: IR-2024-004
+DATE: 2024-01-12
+INSPECTOR: I104 - Eng. Sunil Patil
+COMPONENT: Battery Module (BM-001)
+SUBSYSTEM: Power
+INSPECTION METHOD: Thermal Sensor Array Monitoring
+
+FINDINGS:
+Battery module BM-001 exhibited thermal exceedance during charge-discharge cycling. Peak temperature recorded: 72°C. Acceptance limit per IEC 62133 is 70°C maximum. This represents the third occurrence of overheating in this component.
+
+RULE TRIGGERED: R007 - Battery Thermal Limit (IEC 62133) | R002 - Repeated Anomaly Escalation (AS9100D)
+ACTION REQUIRED: FAIL + ESCALATE - Three recurrences triggers mandatory chief engineer escalation.
+COMPLIANCE STATUS: FAILED - ESCALATED
+
+CORRECTIVE ACTION: Thermal interface material (TIM) between cells and cold plate must be replaced with higher thermal conductivity compound (>5 W/mK). Root cause analysis initiated. Cell replacement under evaluation.
+
+============================================================
+
+REPORT ID: IR-2024-005
+DATE: 2024-01-14
+INSPECTOR: I105 - Eng. Kavita Desai
+COMPONENT: Avionics Casing (AC-001)
+SUBSYSTEM: Avionics
+INSPECTION METHOD: Thermal Cycling Visual Inspection
+
+FINDINGS:
+Avionics casing AC-001 shows visible deformation at lid seam following -40°C thermal cycling. Deformation measured at 2.1mm gap at corner joint. This compromises the hermetic seal integrity required for radiation shielding. Severity score: 6 (HIGH).
+
+RULE TRIGGERED: R004 - Avionics Overheating (AS9100D + MIL-STD-810)
+ACTION REQUIRED: HIGH_RISK - Casing design review required. Integration hold pending resolution.
+COMPLIANCE STATUS: NON-COMPLIANT
+
+CORRECTIVE ACTION: Material review initiated. Recommendation to switch from Al-6061 to Al-7075 for improved low-temperature performance. Re-design review board meeting scheduled.
+
+============================================================
+
+REPORT ID: IR-2024-006
+DATE: 2024-01-15
+INSPECTOR: I106 - Eng. Amit Shah
+COMPONENT: Weld Joint (WJ-003)
+SUBSYSTEM: Structure
+INSPECTION METHOD: X-Ray Radiographic Inspection
+
+FINDINGS:
+Weld joint WJ-003 at interface of main bus panel showed porosity distribution in 15mm segment. Three discrete pores detected with maximum diameter 1.8mm. Per AWS D17.1 aerospace welding standard, maximum acceptable pore diameter is 1.0mm and pore distribution must not exceed 2 per 25mm length.
+
+RULE TRIGGERED: R006 - Weld Joint Porosity (AWS D17.1) | R015 - X-Ray Inspection Mandate (AS9100D)
+ACTION REQUIRED: REWORK - Grind and re-weld. Second X-ray inspection mandatory.
+COMPLIANCE STATUS: FAILED - REWORK INITIATED
+
+CORRECTIVE ACTION: Weld ground to base material in defect zone. Re-weld performed by Level 3 certified welder. Post-rework X-ray cleared. Component released for integration.
+
+============================================================
+
+REPORT ID: IR-2024-007
+DATE: 2024-02-02
+INSPECTOR: I104 - Eng. Sunil Patil
+COMPONENT: Battery Module (BM-001)
+SUBSYSTEM: Power
+INSPECTION METHOD: Electrical Testing + Sensor Array
+
+FINDINGS:
+CRITICAL ALERT: Battery module BM-001 shows signs of internal short circuit risk during electrical load test. Cell voltage differential of 0.3V detected between adjacent cells under load. Internal resistance measurement shows 30% increase from baseline. This represents a CRITICAL safety risk.
+
+RULE TRIGGERED: R012 - Short Circuit Risk (IEC 62133)
+ACTION REQUIRED: IMMEDIATE ISOLATION - Remove battery module from integration. Safety quarantine applied.
+COMPLIANCE STATUS: CRITICAL FAILURE - ESCALATED TO SAFETY OFFICER
+
+CORRECTIVE ACTION: Battery module immediately quarantined. All adjacent assemblies inspected for thermal damage. Replacement battery module sourced. Full root cause analysis of cell chemistry initiated. Fourth recurrence triggers program-level review.
+
+============================================================
+
+REPORT ID: IR-2024-008
+DATE: 2024-01-23
+INSPECTOR: I109 - Dr. Arun Menon
+COMPONENT: Spacecraft Bus (SB-001)
+SUBSYSTEM: All Subsystems
+INSPECTION METHOD: Thermal Vacuum Chamber Test
+
+FINDINGS:
+System-level thermal vacuum test of integrated spacecraft bus revealed anomalous temperature spike in power subsystem zone at 95°C. This exceeds the design limit of 85°C for avionics in proximity to battery module. The anomaly persisted for 12 minutes before autonomous protection shutdown engaged.
+
+RULE TRIGGERED: R013 - Thermal Vac Anomaly (ECSS-E-ST-10) | R004 - Avionics Overheating
+ACTION REQUIRED: INVESTIGATE - Full thermal model correlation required. Launch hold in effect.
+COMPLIANCE STATUS: NON-COMPLIANT - INVESTIGATION ACTIVE
+
+CORRECTIVE ACTION: Thermal model being updated with as-built measurement data. Suspected root cause: combined effect of battery overheating and inadequate thermal isolation between power and avionics zones. Redesign of internal thermal barrier under review. Estimated resolution: 15 working days.

@@ -1,0 +1,16 @@
+rule_id,rule_name,standard,component,condition,threshold,action,severity_trigger,explanation,priority
+R001,Crack Severity Threshold,AS9100D,All Components,severity_score > 8,8,FAIL,CRITICAL,Any crack with severity > 8 results in immediate component failure and escalation to chief engineer,1
+R002,Repeated Anomaly Escalation,AS9100D,All Components,recurrence_count > 2,2,ESCALATE,HIGH,More than 2 recurring defects on same component triggers mandatory escalation and root cause analysis,1
+R003,Propulsion Nozzle Defect,AS9100D + NASA-STD-5019,Propulsion Nozzle,any_defect_detected,0,CRITICAL,CRITICAL,Any detected defect in propulsion nozzle is classified CRITICAL and requires immediate halt of integration,1
+R004,Avionics Overheating,AS9100D + MIL-STD-810,Avionics Casing,temperature > 85,85,HIGH_RISK,HIGH,Avionics casing temperature exceeding 85C triggers HIGH RISK classification and thermal redesign review,1
+R005,Ultrasonic Threshold Failure,AS9100D,Thermal Panel + Bonding Layer,ultrasonic_failure = True,NA,NON_COMPLIANT,HIGH,Ultrasonic inspection failure results in NON-COMPLIANT status; re-inspection mandatory before integration,2
+R006,Weld Joint Porosity,AWS D17.1,Weld Joint,porosity_detected = True,NA,REWORK,HIGH,Any porosity detected in weld joint requires mandatory rework before structural certification,2
+R007,Battery Thermal Limit,IEC 62133,Battery Module,temperature > 70,70,FAIL,HIGH,Battery module temperature exceeding 70C during testing triggers immediate FAIL and cell replacement evaluation,1
+R008,Antenna Misalignment,ECSS-Q-ST-70,Antenna Mount,misalignment_degrees > 0.5,0.5,REWORK,MEDIUM,Antenna misalignment exceeding 0.5 degrees requires realignment; > 1.5 degrees requires mount replacement,2
+R009,Adhesion Peel Strength,ASTM D1876,Bonding Layer,peel_strength < 15,15,FAIL,HIGH,Bonding layer peel strength below 15 N/mm fails acceptance criteria; full re-bond process required,2
+R010,Vibration Resonance,MIL-STD-1540,Structure,resonance_hz < 50,50,REVIEW,MEDIUM,Resonance frequency below 50Hz during vibration test requires damper review and re-test,3
+R011,Corrosion Detection,AS9100D,All Components,corrosion_detected = True,NA,INSPECT,LOW,Any detected corrosion requires surface treatment and re-inspection within 5 working days,3
+R012,Short Circuit Risk,IEC 62133,Battery Module,short_circuit_risk = True,NA,ISOLATE,CRITICAL,Short circuit risk in battery module requires immediate isolation and replacement of affected cells,1
+R013,Thermal Vac Anomaly,ECSS-E-ST-10,All Subsystems,thermal_vac_anomaly = True,NA,INVESTIGATE,HIGH,Anomaly detected during thermal vacuum test requires full investigation before flight clearance,1
+R014,Bonding Cure Verification,ASTM E595,Bonding Layer,cure_temp_deviation > 5,5,REWORK,MEDIUM,Bonding cure temperature deviation > 5C from specification requires re-cure verification,3
+R015,X-Ray Inspection Mandate,AS9100D,Weld Joint,weld_thickness > 10mm,10,MANDATORY_XRAY,HIGH,Weld joints exceeding 10mm thickness require mandatory X-ray inspection before structural clearance,2

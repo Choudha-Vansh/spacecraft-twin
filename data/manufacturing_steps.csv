@@ -1,0 +1,31 @@
+step_id,step_name,subsystem,component,process_type,duration_hours,technician_id,timestamp,status,notes
+S001,Panel Cutting,Thermal Management,Thermal Panel,Fabrication,4.5,T101,2024-01-05 08:00,Completed,Cut to specification using CNC
+S002,Panel Bonding,Thermal Management,Thermal Panel,Bonding,6.0,T102,2024-01-05 13:00,Completed,Adhesive bonding of composite layers
+S003,Thermal Coating,Thermal Management,Thermal Panel,Coating,3.5,T103,2024-01-06 08:00,Completed,MLI blanket application
+S004,Ultrasonic Inspection,Thermal Management,Thermal Panel,Inspection,2.0,T104,2024-01-06 12:00,Failed,Delamination detected at bonding layer
+S005,Nozzle Machining,Propulsion,Propulsion Nozzle,Fabrication,8.0,T105,2024-01-07 08:00,Completed,High-temperature alloy machining
+S006,Nozzle Welding,Propulsion,Propulsion Nozzle,Welding,5.0,T106,2024-01-07 17:00,Completed,TIG welding applied
+S007,Nozzle Pressure Test,Propulsion,Propulsion Nozzle,Testing,3.0,T107,2024-01-08 08:00,Failed,Micro-crack detected at weld joint
+S008,Nozzle Re-Welding,Propulsion,Propulsion Nozzle,Rework,5.0,T106,2024-01-09 08:00,Completed,Re-weld and re-inspection
+S009,Antenna Mount Assembly,Communication,Antenna Mount,Assembly,4.0,T108,2024-01-10 08:00,Completed,Bracket alignment verified
+S010,Antenna Torque Test,Communication,Antenna Mount,Testing,1.5,T109,2024-01-10 13:00,Completed,Torque within specification
+S011,Antenna Alignment Check,Communication,Antenna Mount,Inspection,1.0,T110,2024-01-10 15:00,Failed,Misalignment of 1.2 degrees detected
+S012,Battery Cell Integration,Power,Battery Module,Assembly,6.0,T111,2024-01-11 08:00,Completed,18650 cell stack assembled
+S013,Battery Charging Cycle,Power,Battery Module,Testing,12.0,T112,2024-01-11 15:00,Completed,Full charge-discharge cycle
+S014,Battery Thermal Test,Power,Battery Module,Testing,4.0,T113,2024-01-12 08:00,Failed,Overheating at 72C above limit
+S015,Avionics PCB Installation,Avionics,Avionics Casing,Assembly,5.0,T114,2024-01-13 08:00,Completed,PCB secured and connectors verified
+S016,Avionics EMI Test,Avionics,Avionics Casing,Testing,3.0,T115,2024-01-13 14:00,Completed,EMI within acceptable limits
+S017,Avionics Thermal Cycling,Avionics,Avionics Casing,Testing,8.0,T116,2024-01-14 08:00,Failed,Casing deformation at -40C
+S018,Weld Joint Inspection,Structure,Weld Joint,Inspection,2.5,T117,2024-01-15 08:00,Failed,Porosity detected in weld seam
+S019,Weld Joint Rework,Structure,Weld Joint,Rework,4.0,T106,2024-01-15 11:00,Completed,Porosity filled and polished
+S020,Weld Joint X-Ray,Structure,Weld Joint,Inspection,1.5,T118,2024-01-15 16:00,Completed,No defects found post-rework
+S021,Bonding Layer Application,Thermal Management,Bonding Layer,Bonding,3.0,T102,2024-01-16 08:00,Completed,Epoxy bonding applied uniformly
+S022,Bonding Layer Cure,Thermal Management,Bonding Layer,Processing,12.0,T102,2024-01-16 12:00,Completed,Oven cure at 120C
+S023,Bonding Layer Peel Test,Thermal Management,Bonding Layer,Testing,1.0,T119,2024-01-17 08:00,Failed,Peel strength below 15 N/mm threshold
+S024,Vibration Test Mounting,Structure,Vibration Test Rig,Testing,2.0,T120,2024-01-18 08:00,Completed,All subsystems mounted
+S025,Vibration Test Run 1,Structure,Vibration Test Rig,Testing,4.0,T120,2024-01-18 11:00,Failed,Antenna mount resonance at 45Hz
+S026,Vibration Test Run 2,Structure,Vibration Test Rig,Testing,4.0,T120,2024-01-19 08:00,Completed,Post-fix resonance cleared
+S027,Ultrasonic Scan Panel 2,Thermal Management,Thermal Panel,Inspection,2.0,T104,2024-01-20 08:00,Completed,No delamination found
+S028,Final Integration Check,All Subsystems,Spacecraft Bus,Assembly,8.0,T121,2024-01-22 08:00,Completed,All subsystems integrated
+S029,System Level Thermal Vac,All Subsystems,Spacecraft Bus,Testing,24.0,T122,2024-01-23 08:00,Failed,Power subsystem anomaly at 95C
+S030,Final Acceptance Review,All Subsystems,Spacecraft Bus,Review,4.0,T123,2024-01-25 08:00,In Progress,Pending resolution of thermal anomaly

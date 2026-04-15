@@ -1,0 +1,21 @@
+defect_id,component,subsystem,defect_type,severity_score,severity_label,detected_by,detection_method,timestamp,status,recurrence_count,corrective_action,resolution_status,inspector_id
+D001,Thermal Panel,Thermal Management,Delamination,7,HIGH,Automated,Ultrasonic Inspection,2024-01-06 12:30,Open,1,Re-bond and re-inspect,Pending,I101
+D002,Propulsion Nozzle,Propulsion,Micro-Crack,9,CRITICAL,Manual,Visual + PT Inspection,2024-01-08 09:15,Open,1,Re-weld and pressure test,In Progress,I102
+D003,Antenna Mount,Communication,Misalignment,5,MEDIUM,Automated,Laser Alignment Check,2024-01-10 15:30,Resolved,2,Realign and re-torque,Completed,I103
+D004,Battery Module,Power,Overheating,8,HIGH,Sensor,Thermal Sensor Array,2024-01-12 10:00,Open,3,Replace thermal interface material,Pending,I104
+D005,Avionics Casing,Avionics,Deformation,6,HIGH,Manual,Visual Inspection,2024-01-14 12:00,Open,1,Replace casing material,Pending,I105
+D006,Weld Joint,Structure,Porosity,7,HIGH,Automated,X-Ray Inspection,2024-01-15 09:00,Resolved,1,Grind and re-weld,Completed,I106
+D007,Bonding Layer,Thermal Management,Adhesion Failure,8,HIGH,Manual,Peel Test,2024-01-17 09:00,Open,2,Re-apply adhesive with increased pressure,Pending,I107
+D008,Vibration Test Rig,Structure,Resonance,6,MEDIUM,Automated,Accelerometer,2024-01-18 13:00,Resolved,1,Damper installation,Completed,I108
+D009,Thermal Panel,Thermal Management,Corrosion,4,LOW,Manual,Visual Inspection,2024-01-20 10:00,Open,1,Surface treatment,Pending,I101
+D010,Spacecraft Bus,All Subsystems,Overheating,8,HIGH,Sensor,Thermal Vac Chamber,2024-01-23 16:00,Open,1,Investigate power subsystem,Pending,I109
+D011,Propulsion Nozzle,Propulsion,Micro-Crack,9,CRITICAL,Manual,PT Inspection,2024-01-25 08:00,Open,2,Full nozzle replacement,Pending,I102
+D012,Battery Module,Power,Overheating,9,CRITICAL,Sensor,Thermal Sensor Array,2024-01-26 10:00,Open,4,Battery cell replacement,Escalated,I104
+D013,Avionics Casing,Avionics,Corrosion,5,MEDIUM,Manual,Visual Inspection,2024-01-27 09:00,Open,1,Corrosion inhibitor application,Pending,I105
+D014,Weld Joint,Structure,Micro-Crack,8,HIGH,Automated,Ultrasonic Inspection,2024-01-28 10:00,Open,1,TIG re-weld,Pending,I106
+D015,Thermal Panel,Thermal Management,Delamination,7,HIGH,Automated,Ultrasonic Inspection,2024-01-29 11:00,Open,3,Full panel replacement,Escalated,I101
+D016,Antenna Mount,Communication,Misalignment,5,MEDIUM,Automated,Laser Alignment,2024-01-30 09:00,Open,3,Mechanical adjustment,Pending,I103
+D017,Bonding Layer,Thermal Management,Adhesion Failure,8,HIGH,Manual,Peel Test,2024-01-31 10:00,Open,3,Process review required,Escalated,I107
+D018,Propulsion Nozzle,Propulsion,Corrosion,7,HIGH,Manual,Visual + PT,2024-02-01 08:00,Open,1,Surface treatment + coating,Pending,I102
+D019,Battery Module,Power,Short Circuit Risk,10,CRITICAL,Sensor,Electrical Test,2024-02-02 10:00,Open,1,Immediate isolation,Escalated,I104
+D020,Avionics Casing,Avionics,Overheating,9,CRITICAL,Sensor,Thermal Camera,2024-02-03 11:00,Open,2,Redesign thermal management,Escalated,I105

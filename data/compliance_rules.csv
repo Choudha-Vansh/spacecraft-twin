@@ -1,0 +1,16 @@
+compliance_id,standard,standard_full_name,clause,requirement,applicable_component,verification_method,current_status,evidence_document,last_audit_date
+C001,AS9100D,Quality Management Systems Aerospace,8.5.1,Process control for manufacturing operations,All Components,Process Audit,Partial Compliance,QA-PROC-001,2024-01-15
+C002,AS9100D,Quality Management Systems Aerospace,8.6,Release of products and services - final inspection,Spacecraft Bus,Inspection Record,Non-Compliant,IR-2024-008,2024-01-23
+C003,NASA-STD-5019,Fracture Control Requirements for Spaceflight Hardware,4.2,Fracture control for fracture critical parts,Propulsion Nozzle,NDE Report,Non-Compliant,IR-2024-002,2024-01-08
+C004,MIL-STD-810,Environmental Engineering Considerations,Method 514.8,Vibration testing,All Subsystems,Test Report,Compliant,VIB-RPT-001,2024-01-19
+C005,MIL-STD-1540,Test Requirements for Launch Upper-Stage and Space Vehicles,4.3.2,Thermal vacuum testing,Spacecraft Bus,Thermal Vac Report,Non-Compliant,IR-2024-008,2024-01-23
+C006,IEC 62133,Safety requirements for portable sealed secondary cells,7.3.2,Thermal abuse testing,Battery Module,Test Report,Non-Compliant,IR-2024-004,2024-01-12
+C007,ECSS-Q-ST-70,Space product assurance materials,Clause 5.3,Material qualification,Avionics Casing,Material Certificate,Partial Compliance,MAT-CERT-001,2024-01-14
+C008,ECSS-E-ST-10,Space engineering system engineering,6.4,System validation testing,Spacecraft Bus,Test Report,Non-Compliant,IR-2024-008,2024-01-23
+C009,AWS D17.1,Specification for Fusion Welding for Aerospace Applications,All,Welding qualification and inspection,Weld Joint,Weld Inspection Record,Compliant,WLD-RPT-001,2024-01-20
+C010,ASTM D1876,Standard Test Method for Peel Resistance of Adhesives,All,Peel strength verification,Bonding Layer,Peel Test Report,Non-Compliant,IR-2024-007,2024-01-17
+C011,AS9100D,Quality Management Systems Aerospace,8.7,Control of nonconforming outputs,All Components,NCR Log,Partial Compliance,NCR-LOG-001,2024-01-28
+C012,ECSS-Q-ST-70-71,Space product assurance adhesive bonding,5.2,Bonding process control,Bonding Layer,Process Record,Non-Compliant,IR-2024-001,2024-01-06
+C013,NASA-STD-8739.4,Crimping Interconnecting Cables and Harnesses,6.1,Electrical connector inspection,Avionics Casing,Inspection Record,Compliant,ELEC-RPT-001,2024-01-13
+C014,MIL-STD-461,Electromagnetic Compatibility Requirements,RS103,Radiated susceptibility,Avionics Casing,EMI Test Report,Compliant,EMI-RPT-001,2024-01-13
+C015,AS9100D,Quality Management Systems Aerospace,10.2,Nonconformity and corrective action,All Components,CAPA Log,In Progress,CAPA-LOG-001,2024-02-01

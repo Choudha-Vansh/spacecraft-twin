@@ -1,0 +1,9 @@
+subsystem_id,subsystem_name,responsible_engineer,component_count,criticality_level,mass_kg,power_budget_W,thermal_limit_C,launch_segment,last_review_date,status
+SS001,Thermal Management,Dr. Meera Sharma,8,HIGH,12.5,45,120,Cruise,2024-01-20,Under Review
+SS002,Propulsion,Eng. Rajesh Kumar,12,CRITICAL,45.2,380,900,All,2024-01-25,Hold
+SS003,Communication,Eng. Priya Nair,6,HIGH,8.3,120,85,All,2024-01-30,Conditional
+SS004,Power,Eng. Sunil Patil,5,CRITICAL,18.7,0,70,All,2024-02-03,Hold
+SS005,Avionics,Eng. Kavita Desai,15,CRITICAL,6.2,95,85,All,2024-01-28,Under Review
+SS006,Structure,Eng. Amit Shah,20,HIGH,87.3,0,150,Launch,2024-01-22,Cleared
+SS007,Attitude Control,Dr. Arun Menon,9,HIGH,11.4,65,80,All,2024-01-18,Cleared
+SS008,Payload,Eng. Nina Joshi,7,MEDIUM,22.1,180,75,Orbit,2024-01-15,Cleared
